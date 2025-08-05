@@ -1,0 +1,197 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Cabeçalho */
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fonte e fundo */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9f6f7;
+  color: #3a3a3a;
+}
+
+/* Container para centralizar */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient( #f4bfd2);
+  box-shadow: 0 4px 8px rgba(216, 156, 167, 0.4);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 3px;
+  font-family: 'Georgia', serif;
+  user-select: none;
+}
+
+/* Menu */
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin-top: 12px;
+  justify-content: flex-start;
+}
+
+/* Links do menu */
+.menu li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: 
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.2s ease;
+  display: inline-block;
+}
+
+/* Hover e foco */
+.menu li a:hover,
+.menu li a:focus {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #4b2232;
+  transform: scale(1.05);
+  outline: none;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  .menu {
+    gap: 25px;
+  }
+
+  .logo {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 12px 0;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .logo {
+    font-size: 2rem;
+  }
+}
+
+/* Banner *
+
+.banner h2 {
+    font-size: 40px;
+}
+
+.banner p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* Produtos */
+.produtos {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.produtos h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.produtos-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.produto {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    padding: 20px;
+    text-align: center;
+}
+
+.produto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.produto h3 {
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+.produto p {
+    font-size: 20px;
+    color: #140504;
+    margin: 10px 0;
+}
+
+.produto button {
+    padding: 10px;
+    background-color: #fda9c3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.produto button:hover {
+    background-color: #fa9bdd;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    background-color: #2d2d2d;
+    color: white;
+    padding: 20px;
+    margin-top: 50px;
+}
